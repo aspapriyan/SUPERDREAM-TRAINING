@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0354-russian-doll-envelopes](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0354-russian-doll-envelopes) |
 | [0393-utf-8-validation](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0393-utf-8-validation) |
+| [0881-boats-to-save-people](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0881-boats-to-save-people) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -276,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0321-create-maximum-number](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0321-create-maximum-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0345-reverse-vowels-of-a-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0881-boats-to-save-people](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0881-boats-to-save-people) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -290,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0330-patching-array](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0330-patching-array) |
 | [0334-increasing-triplet-subsequence](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0334-increasing-triplet-subsequence) |
 | [0402-remove-k-digits](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0402-remove-k-digits) |
+| [0881-boats-to-save-people](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0881-boats-to-save-people) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 ## Bit Manipulation
 |  |
@@ -360,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0354-russian-doll-envelopes](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0354-russian-doll-envelopes) |
+| [0881-boats-to-save-people](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0881-boats-to-save-people) |
 ## Merge Sort
 |  |
 | ------- |
@@ -546,4 +550,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0352-data-stream-as-disjoint-intervals) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
