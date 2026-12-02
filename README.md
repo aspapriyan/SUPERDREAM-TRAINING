@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0211-design-add-and-search-words-data-structure](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0310-minimum-height-trees](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0310-minimum-height-trees) |
+| [1202-smallest-string-with-swaps](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/1202-smallest-string-with-swaps) |
 ## Binary Tree
 |  |
 | ------- |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0301-remove-invalid-parentheses) |
 | [0310-minimum-height-trees](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0310-minimum-height-trees) |
 | [0322-coin-change](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0322-coin-change) |
+| [1202-smallest-string-with-swaps](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/1202-smallest-string-with-swaps) |
 ## Array
 |  |
 | ------- |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0354-russian-doll-envelopes](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0354-russian-doll-envelopes) |
 | [0393-utf-8-validation](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0393-utf-8-validation) |
 | [0881-boats-to-save-people](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0881-boats-to-save-people) |
+| [1202-smallest-string-with-swaps](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/1202-smallest-string-with-swaps) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -198,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0355-design-twitter](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0355-design-twitter) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0398-random-pick-index](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0398-random-pick-index) |
+| [1202-smallest-string-with-swaps](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/1202-smallest-string-with-swaps) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -262,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0394-decode-string](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0394-decode-string) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0402-remove-k-digits](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0402-remove-k-digits) |
+| [1202-smallest-string-with-swaps](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/1202-smallest-string-with-swaps) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 ## DP on Trees
 |  |
@@ -364,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0354-russian-doll-envelopes](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0354-russian-doll-envelopes) |
 | [0881-boats-to-save-people](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0881-boats-to-save-people) |
+| [1202-smallest-string-with-swaps](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/1202-smallest-string-with-swaps) |
 ## Merge Sort
 |  |
 | ------- |
@@ -550,6 +556,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/0352-data-stream-as-disjoint-intervals) |
+| [1202-smallest-string-with-swaps](https://github.com/aspapriyan/SUPERDREAM-TRAINING/tree/master/1202-smallest-string-with-swaps) |
 ## Data Stream
 |  |
 | ------- |
